@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+keystore.json
+keystore.json.salts
+*.aesl
+*.dec
+.venv/

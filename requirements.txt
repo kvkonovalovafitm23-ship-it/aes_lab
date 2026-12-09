@@ -1,0 +1,2 @@
+cryptography>=42.0
+matplotlib>=3.7   # необов'язково: лише для графіка у bench.py
